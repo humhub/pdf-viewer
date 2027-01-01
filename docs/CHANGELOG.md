@@ -4,6 +4,7 @@ Changelog
 1.1.9 (Unreleased)
 ------------------
 - Fix #23: Access to the PDF viewer is checked for the file
+- Enh: Automated code refactoring for HumHub 1.18 using Rector
 
 1.1.8 (October 17, 2026)
 ------------------------

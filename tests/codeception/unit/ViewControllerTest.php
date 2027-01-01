@@ -80,7 +80,7 @@ class ViewControllerTest extends HumHubDbTestCase
         $previous = Yii::$app->controller;
         Yii::$app->controller = $controller;
         try {
-            return $controller->$action();
+            return $controller->{$action}();
         } finally {
             Yii::$app->controller = $previous;
         }
